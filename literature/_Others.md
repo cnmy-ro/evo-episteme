@@ -8,8 +8,9 @@ Physics:
 - Max Welling, Sirui Lu, Lars Holdijk - Generative AI and Stochastic Thermodynamics
 - Nielsen, Critchley, Dodson - Computational Information Geometry
 
-Natural Sciences:
+Natural Philosophy:
 - Goethe - The Metamorphosis of Plants
+- Ralph Waldo Emerson - Self-Reliance; Power; Nature; Intellect; The Over-soul
 
 Probability theory:
 - Pierre-Simon Marquis de Laplace - Theorie Analytique des Probabilites; A Philosophical Essay on Probabilities
