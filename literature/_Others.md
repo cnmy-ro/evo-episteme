@@ -21,12 +21,14 @@ Probability theory:
 - Judea Pearl - Probabilistic Reasoning in Intelligent Systems
 
 Formal logic:
+- Leibniz - 
 - Gottlob Frege - Begriffsschrift
 - Gottlob Frege - Grundgesetze der Arithmetik
 - Bertrand Russell, Alfred North Whitehead - Principia Mathematica
 - Kurt Gödel - On Formally Undecidable Propositions of Principia Mathematica and Related Systems
 - Ernest Nagel, James R. Newman - Gödel's Proof
-- Avi Wigderson (2010). The Gödel Phenomena in Mathematics: A Modern View
+- Avi Wigderson - The Gödel Phenomena in Mathematics: A Modern View
+- Avi Wigderson - Knowledge, Creativity and P versus NP
 - Douglas Hofstadter - Gödel Escher Bach
 - Ray Solomonoff - A Formal Theory of Inductive Inference
 - Rathmanner, Hutter - A Philosophical Treatise of Universal Induction
