@@ -8,17 +8,12 @@ Physics:
 - Max Welling, Sirui Lu, Lars Holdijk - Generative AI and Stochastic Thermodynamics
 - Nielsen, Critchley, Dodson - Computational Information Geometry
 
-Natural Philosophy:
-- Goethe - The Metamorphosis of Plants
-- Ralph Waldo Emerson - Self-Reliance; Power; Nature; Intellect; The Over-soul
-
 Probability theory:
 - Pierre-Simon Marquis de Laplace - Theorie Analytique des Probabilites; A Philosophical Essay on Probabilities
 - Andrey Kolmogorov - Grundbegriffe der Wahrscheinlichkeitsrechnung (Foundations of the Theory of Probability)
 - Edwin Jaynes - Probability Theory: The Logic of Science
-- Edwin Jaynes - Prior Information and Ambiguity in Inverse Problems
-- Judea Pearl - Causality: models, reasoning, and inference
-- Judea Pearl - Probabilistic Reasoning in Intelligent Systems
+- Edwin Jaynes - Prior Probability. [(IEEE Transactions on Systems Science and Cybernetics, 1968)](https://ieeexplore.ieee.org/document/4082152)
+- Edwin Jaynes - Prior Information and Ambiguity in Inverse Problems. [(SIAM-AMS Proceedings, 1984)](https://bayes.wustl.edu/etj/articles/ambiguity.pdf)
 
 Formal logic:
 - Leibniz - 
@@ -39,6 +34,10 @@ Formal logic:
 Decision theory:
 - John von Neumann, Oskar Morgenstern - Theory of Games and Economic Behavior
 
+Causality:
+- Judea Pearl - Causality: models, reasoning, and inference
+- Judea Pearl - Probabilistic Reasoning in Intelligent Systems
+
 Epistemology:
 - David Hume - A Treatise of Human Nature
 - E.O. Wilson - Consilience
@@ -47,5 +46,9 @@ Epistemology:
 
 Metaphysics:
 - Benedict de Spinoza - Ethics
-- Leibniz - Monadology
+- Gottfried Leibniz - Monadology
 - Henri Bergson - Time and Free Will; Matter and Memory; Creative Evolution
+
+Natural Philosophy:
+- Goethe - The Metamorphosis of Plants
+- Ralph Waldo Emerson - Self-Reliance; Power; Nature; Intellect; The Over-soul
