@@ -7,3 +7,6 @@ Concepts from the book "Relativity" by Einstein:
 - Principle of Relativity
 - Speed of light being the fundamental quantity that determines space and time
 - Lorentz tranformation
+
+(Appendix)
+- Space refers to "extension"
